@@ -1,0 +1,229 @@
+body {
+    background-color: #0f0f0f;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background-color: #0f0f0f;
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important;
+    margin: 0 10px;
+}
+
+.navbar-nav .nav-link.active {
+    color: #ff6600 !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: url('fitness Website/hero nutrition image.png') center center/cover;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.btn-orange {
+    background: #ff6600;
+    border: none;
+    color: #fff;
+}
+
+.btn-orange:hover {
+    background: #e65c00;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Nutrition Section Styling */
+.nutrition-section {
+    color: white;
+}
+
+.nutrition-image-container {
+    border: 3px solid #6c757d;
+}
+
+.nutrition-image-container img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.accordion-button {
+    background-color: #212529 !important;
+    color: white !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #212529 !important;
+    color: white !important;
+}
+
+.accordion-button::after {
+    filter: invert(1);
+}
+
+.accordion-body {
+    background-color: #212529;
+    padding: 20px;
+}
+
+.accordion-item {
+    border: 1px solid #6c757d;
+}
+
+.apply-btn {
+    border-radius: 0;
+    padding: 10px 40px;
+}
+
+body {
+    background-color: #121212;
+    color: white;
+}
+
+/* General Section Styling */
+.fuel-up-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Top Divider Styling */
+.divider {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.divider .dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    border-radius: 50%;
+}
+
+/* Headings and Text */
+h2,
+h3,
+h4 {
+    font-weight: 600;
+}
+
+.you-feel-better {
+    font-size: 1.5rem;
+}
+
+.text-muted {
+    color: #888 !important;
+}
+
+.small-text {
+    font-size: 0.9rem;
+}
+
+/* Shake Menu Styling */
+.shake-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1px dotted #888;
+    line-height: 1.5;
+}
+
+.shake-title .price {
+    font-weight: bold;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.shake-title:last-child {
+    border-bottom: none;
+}
+
+
+.shake-title:nth-child(1) {
+    color: #ffc107;
+}
+
+.shake-title:nth-child(2) {
+    color: #ffc107;
+}
+
+.shake-title:nth-child(3) {
+    color: #ffc107;
+}
+
+footer {
+    background: #111;
+    color: #ccc;
+}
+
+.footer h5,
+.footer h6 {
+    color: #fff;
+}
+
+.footer a {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
+.social-icons a {
+    font-size: 18px;
+    color: #aaa;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}

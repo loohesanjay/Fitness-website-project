@@ -1,0 +1,203 @@
+body {
+    background-color: #0f0f0f;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background-color: #0f0f0f;
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important;
+    margin: 0 10px;
+}
+
+.navbar-nav .nav-link.active {
+    color: #ff6600 !important;
+}
+
+.hero {
+    background: url('Fitness Website/hero home image.png') center center/cover;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.btn-orange {
+    background: #ff6600;
+    border: none;
+    color: #fff;
+}
+
+.btn-orange:hover {
+    background: #e65c00;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.section-dark {
+    background: #151515;
+    padding: 60px 20px;
+}
+
+.why-card {
+    background: #1e1e1e;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.why-card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #ff6600;
+}
+
+.why-card:hover {
+    background: #ff6600;
+    color: #fff;
+}
+
+.why-card:hover i {
+    color: #fff;
+}
+
+.highlight {
+    background: linear-gradient(to bottom, #ff6600, #1e1e1e);
+    color: #fff;
+}
+
+.highlight i {
+    color: #fff;
+}
+
+body {
+    background-color: #0f0f0f;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.section-dark {
+    background: #151515;
+    padding: 60px 20px;
+}
+
+h2 {
+    color: #fff;
+}
+
+.text-muted {
+    color: #b5b5b5 !important;
+}
+
+/* Gallery images */
+.gallery-img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+
+/* FAQ */
+.accordion-button {
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #ff6600;
+    color: #fff;
+}
+
+.accordion-body {
+    background-color: #1e1e1e;
+    color: #ddd;
+}
+
+.accordion-item {
+    border: none;
+    border-bottom: 1px solid #333;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.testimonial-box {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    max-width: 600px;
+    color: #fff;
+}
+
+.footer {
+    background: #111;
+    color: #ccc;
+}
+
+.footer h5,
+.footer h6 {
+    color: #fff;
+}
+
+.footer a {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
+.social-icons a {
+    font-size: 18px;
+    color: #aaa;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
